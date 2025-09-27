@@ -1,0 +1,55 @@
+.flex .heroSection {
+  display: flex;
+  width: 100%;
+  height: 75vh;
+  background-image: url(/src/Images/Home-1-Banner-Background-3.jpg);
+  background-size: cover;
+  background-position: center;
+  z-index: -1;
+  justify-content: space-evenly;
+  margin-top: -56px;
+}
+.flex .heroSection .image {
+  position: relative;
+  width: 450px;
+}
+.heroSection .image img {
+  object-fit: contain;
+  position: absolute;
+  top: -20px;
+  left: 80px;
+}
+.heroSection .heroText {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  max-width: 700px;
+  font-family: "Courier New", Courier, monospace;
+}
+.heroSection .heroText h1 {
+  width: 95%;
+  font-size: 85px;
+  font-weight: 900;
+  color: #fff;
+}
+.heroSection .heroText p {
+  font-size: 20px;
+  font-weight: 900;
+}
+.heroSection .heroText .heroButtons button.shopNow {
+  color: #fff;
+  background: black;
+  padding: 10px;
+  border-radius: 10px;
+  margin-right: 20px;
+  cursor: pointer;
+}
+.heroSection .heroText .heroButtons button.learnMore {
+  color: #fff;
+  background: black;
+  padding: 10px;
+  border-radius: 10px;
+  margin-right: 20px;
+  cursor: pointer;
+}

@@ -1,0 +1,8 @@
+footer {
+  width: 100%;
+  height: 50vh;
+  background-image: url(https://dizy.radiantthemes.com/wp-content/uploads/2018/10/Footer-One-Background-Image.jpg?id=2488);
+  background-size: cover;
+  background-position: center;
+  display: flex;
+}
